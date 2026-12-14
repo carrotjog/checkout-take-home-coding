@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!pyproject.toml
+!poetry.lock
+!payment_gateway_api/
+!payment_gateway_api/*.py

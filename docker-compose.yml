@@ -12,4 +12,13 @@ services:
       - type: bind
         source: ./imposters
         target: /imposters
-      
+
+  gateway:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      BANK_BASE_URL: http://bank_simulator:8080
+      BANK_TIMEOUT_SECONDS: ${BANK_TIMEOUT_SECONDS:-3}
+    depends_on:
+      - bank_simulator

@@ -8,6 +8,7 @@ def main():
         port=8000,
         reload=True,
         workers=1,
+        access_log=False,
     )
 
 
